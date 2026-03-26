@@ -1,0 +1,22 @@
+# Python 3.13+ recomendado
+
+# Manipulação e estruturação de dados
+pandas==3.0.2
+
+# Requisições Web
+requests>=2.31.0
+
+# Parsing de HTML
+beautifulsoup4>=4.12.3
+
+# Agentes de IA (usado em messages.py)
+agno>=2.4.1
+
+# Cliente OpenAI (usado pelo Agno)
+openai>=1.30.0
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Geração de dados mockados (apenas para desenvolvimento)
+faker>=24.0.0

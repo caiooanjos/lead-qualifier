@@ -1,0 +1,53 @@
+# ==========================================
+# AMBIENTES VIRTUAIS
+# ==========================================
+.venv/
+.venv-1/
+env/
+venv/
+
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==========================================
+# DADOS REAIS — NUNCA COMMITAR
+# ==========================================
+data/input/*.csv
+data/input/*.xlsx
+data/input/*.xls
+
+# Exceções: arquivos mockados PODEM subir
+!data/input/mock_license_list.csv
+!data/input/mock_crm.csv
+
+# Outputs são gerados pelo código — não precisam subir
+data/output/*.csv
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/*.log
+
+# ==========================================
+# SISTEMA OPERACIONAL
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# EDITORES / IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+
+# ==========================================
+# VARIÁVEIS DE AMBIENTE
+# ==========================================
+.env
+.env.local
